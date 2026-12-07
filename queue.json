@@ -988,5 +988,61 @@
   "id": 89,
   "pin_id": "952229914986027690",
   "date": "2026-12-06"
+ },
+ {
+  "id": 90,
+  "image": "pencil-path-pals/ppp-pin1-hero.png",
+  "board_id": "952229983653093758",
+  "link": "https://www.amazon.com/dp/B0HV4R6GYZ",
+  "title": "Handwriting Practice Workbook for Preschool to 1st Grade | Trace Letters and Numbers",
+  "description": "Start at the dot, follow the arrows, and watch little writers grow! Pencil Path Pals takes kids ages 3 to 6 from pencil-control warm-ups to letters A to Z, numbers 0 to 20 and 40 first sight words, with stroke-order arrows on every letter. 102 large 8.5 x 11 pages.",
+  "alt": "Pencil Path Pals trace and write handwriting workbook cover with animal friends and a pencil.",
+  "date": "2026-12-07",
+  "status": "posted",
+  "pin_id": "952229914986043137"
+ },
+ {
+  "id": 91,
+  "image": "pencil-path-pals/ppp-pin2-peek-inside.png",
+  "board_id": "952229983653093758",
+  "link": "https://www.amazon.com/dp/B0HV4R6GYZ",
+  "title": "Peek Inside: Letter Tracing Worksheets for Preschool and Kindergarten",
+  "description": "Trace the uppercase letter A, hop over the hills, trace the number 3 and practice sight words. Pencil Path Pals has a full page for every letter and number, plus pencil-control warm-ups and 40 sight words for pre-K to 1st grade.",
+  "alt": "Four handwriting workbook pages: tracing letter A, a pencil control path, tracing number 3 and sight word practice.",
+  "date": "2026-12-08",
+  "status": "queued"
+ },
+ {
+  "id": 92,
+  "image": "pencil-path-pals/ppp-pin3-stroke-order.png",
+  "board_id": "952229983653093758",
+  "link": "https://www.amazon.com/dp/B0HV4R6GYZ",
+  "title": "How to Teach Letter Formation | Stroke Order for Preschoolers",
+  "description": "Teach kids to form letters the right way: start at the dot, follow the numbered arrows, trace the dashes, then write it alone. Every letter A to Z and number 0 to 20 in Pencil Path Pals has a big model with stroke-order arrows.",
+  "alt": "Large letter A with numbered stroke-order arrows, and four steps: start at the dot, follow the arrows, trace, write alone.",
+  "date": "2026-12-09",
+  "status": "queued"
+ },
+ {
+  "id": 93,
+  "image": "pencil-path-pals/ppp-pin4-kindergarten-checklist.png",
+  "board_id": "952229983653093016",
+  "link": "https://www.amazon.com/dp/B0HV4R6GYZ",
+  "title": "Kindergarten Readiness Checklist | Skills to Practice at Home",
+  "description": "Is your child ready for kindergarten? Skills to practice at home: holding a pencil, tracing lines and curves, letters A to Z, writing letters and numbers, counting to 20, reading sight words, writing their name, following directions and cutting with scissors. Pencil Path Pals covers six of them.",
+  "alt": "Kindergarten readiness checklist of nine skills, with stars on the ones practiced in the Pencil Path Pals workbook.",
+  "date": "2026-12-10",
+  "status": "queued"
+ },
+ {
+  "id": 94,
+  "image": "pencil-path-pals/ppp-pin5-educational-stocking-stuffers.png",
+  "board_id": "952229983653093005",
+  "link": "https://www.amazon.com/dp/B0HV4R6GYZ",
+  "title": "Educational Stocking Stuffers for Preschoolers Under $10",
+  "description": "A screen-free stocking stuffer that builds real skills! Pencil Path Pals is a trace and write workbook for ages 3 to 6 with pencil control, letters, numbers and sight words, and stroke-order arrows on every letter.",
+  "alt": "Educational stocking stuffer pin with the Pencil Path Pals workbook cover and a letter A tracing page on a blue background.",
+  "date": "2026-12-11",
+  "status": "queued"
  }
 ]
