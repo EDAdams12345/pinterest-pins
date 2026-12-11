@@ -283,8 +283,9 @@
   "title": "Monster Truck Coloring Page for Kids | Easy and Bold",
   "description": "A smiling monster truck with giant wheels, ready to color! Thick, bold lines for toddlers and preschoolers. Find 39 more friendly trucks and diggers in the Big Rigs and Diggers Coloring Book.",
   "alt": "Black and white monster truck coloring page with big wheels, stars and flags, labeled Monster Truck.",
-  "status": "queued",
-  "id": 24
+  "status": "posted",
+  "id": 24,
+  "pin_id": "952229914986155811"
  },
  {
   "date": "2026-12-11",
@@ -294,8 +295,9 @@
   "title": "Hot Cocoa Coloring Page for Kids | Cute Bunny in a Mug",
   "description": "A sweet bunny peeking out of a giant mug of hot cocoa with a candy cane. A cozy and easy Christmas coloring page for kids ages 3 to 8. Find 39 more holiday pages in the Cozy Critter Christmas Coloring Book.",
   "alt": "Black and white coloring page of a bunny in a big hot cocoa mug with a heart and a candy cane.",
-  "status": "queued",
-  "id": 25
+  "status": "posted",
+  "id": 25,
+  "pin_id": "952229914986155813"
  },
  {
   "image": "page-pins/xmas-p18.png",
@@ -305,8 +307,9 @@
   "description": "A cute Christmas coloring page for kids: fox and bunny snowball fight. Bold, easy lines for toddlers and preschoolers ages 2 to 6, great for Christmas break, classroom parties and quiet time. This page is one of 40 in the Cozy Critter Christmas Coloring Book, with one big 8.5 x 8.5 design per sheet.",
   "alt": "Black and white Christmas coloring page of fox and bunny snowball fight, from the Cozy Critter Christmas Coloring Book.",
   "date": "2026-12-11",
-  "status": "queued",
-  "id": 26
+  "status": "posted",
+  "id": 26,
+  "pin_id": "952229914986155814"
  },
  {
   "image": "page-pins/xmas-p19.png",
@@ -316,8 +319,9 @@
   "description": "A cute Christmas coloring page for kids: snowman and penguin by an igloo. Bold, easy lines for toddlers and preschoolers ages 2 to 6, great for Christmas break, classroom parties and quiet time. This page is one of 40 in the Cozy Critter Christmas Coloring Book, with one big 8.5 x 8.5 design per sheet.",
   "alt": "Black and white Christmas coloring page of snowman and penguin by an igloo, from the Cozy Critter Christmas Coloring Book.",
   "date": "2026-12-11",
-  "status": "queued",
-  "id": 27
+  "status": "posted",
+  "id": 27,
+  "pin_id": "952229914986155816"
  },
  {
   "image": "page-pins/xmas-p20.png",
@@ -327,8 +331,9 @@
   "description": "A cute Christmas coloring page for kids: reindeer with a sleigh full of presents. Bold, easy lines for toddlers and preschoolers ages 2 to 6, great for Christmas break, classroom parties and quiet time. This page is one of 40 in the Cozy Critter Christmas Coloring Book, with one big 8.5 x 8.5 design per sheet.",
   "alt": "Black and white Christmas coloring page of reindeer with a sleigh full of presents, from the Cozy Critter Christmas Coloring Book.",
   "date": "2026-12-11",
-  "status": "queued",
-  "id": 28
+  "status": "posted",
+  "id": 28,
+  "pin_id": "952229914986155817"
  },
  {
   "date": "2026-12-12",
@@ -1061,6 +1066,7 @@
   "description": "A screen-free stocking stuffer that builds real skills! Pencil Path Pals is a trace and write workbook for ages 3 to 6 with pencil control, letters, numbers and sight words, and stroke-order arrows on every letter.",
   "alt": "Educational stocking stuffer pin with the Pencil Path Pals workbook cover and a letter A tracing page on a blue background.",
   "date": "2026-12-11",
-  "status": "queued"
+  "status": "posted",
+  "pin_id": "952229914986155818"
  }
 ]
